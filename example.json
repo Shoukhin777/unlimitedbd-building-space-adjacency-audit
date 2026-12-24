@@ -1,0 +1,18 @@
+{
+  "required": [
+    [
+      "kitchen",
+      "dining"
+    ],
+    [
+      "hall",
+      "store"
+    ]
+  ],
+  "observed": [
+    [
+      "dining",
+      "kitchen"
+    ]
+  ]
+}
