@@ -1,34 +1,154 @@
 [
-  [
-    {
-      "required": [
-        [
-          "kitchen",
-          "dining"
-        ],
-        [
-          "hall",
-          "store"
-        ]
-      ],
-      "observed": [
-        [
-          "dining",
-          "kitchen"
-        ]
-      ]
-    },
-    {
-      "missing": [
-        [
-          "hall",
-          "store"
-        ]
-      ]
-    }
-  ],
-  [
-    {},
-    null
-  ]
+ [
+  {
+   "required": [
+    [
+     "kitchen",
+     "dining"
+    ],
+    [
+     "bedroom",
+     "bathroom"
+    ],
+    [
+     "hall",
+     "store"
+    ]
+   ],
+   "unwanted": [
+    [
+     "kitchen",
+     "toilet"
+    ]
+   ],
+   "observed": [
+    [
+     "dining",
+     "kitchen"
+    ],
+    [
+     "bathroom",
+     "bedroom"
+    ],
+    [
+     "toilet",
+     "kitchen"
+    ],
+    [
+     "hall",
+     "dining"
+    ]
+   ]
+  },
+  {
+   "passed": false,
+   "met": 2,
+   "required": 3,
+   "missing": [
+    [
+     "hall",
+     "store"
+    ]
+   ],
+   "unwanted_found": [
+    [
+     "kitchen",
+     "toilet"
+    ]
+   ],
+   "rooms_not_in_plan": [
+    "store"
+   ]
+  }
+ ],
+ [
+  {
+   "required": [
+    [
+     "a",
+     "b"
+    ]
+   ],
+   "observed": [
+    [
+     "b",
+     "a"
+    ],
+    [
+     "a",
+     "b"
+    ]
+   ]
+  },
+  {
+   "passed": true,
+   "met": 1,
+   "missing": [],
+   "rooms_not_in_plan": []
+  }
+ ],
+ [
+  {
+   "required": [],
+   "observed": []
+  },
+  {
+   "passed": true,
+   "met": 0
+  }
+ ],
+ [
+  {},
+  null
+ ],
+ [
+  {
+   "required": [
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "observed": []
+  },
+  null
+ ],
+ [
+  {
+   "required": [
+    [
+     "a"
+    ]
+   ],
+   "observed": []
+  },
+  null
+ ],
+ [
+  {
+   "required": [
+    [
+     "a",
+     "b"
+    ]
+   ],
+   "unwanted": [
+    [
+     "b",
+     "a"
+    ]
+   ],
+   "observed": []
+  },
+  null
+ ],
+ [
+  {
+   "required": [
+    "ab"
+   ],
+   "observed": []
+  },
+  null
+ ]
 ]

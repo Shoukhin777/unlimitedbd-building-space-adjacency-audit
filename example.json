@@ -1,18 +1,16 @@
 {
   "required": [
-    [
-      "kitchen",
-      "dining"
-    ],
-    [
-      "hall",
-      "store"
-    ]
+    ["kitchen", "dining"],
+    ["bedroom", "bathroom"],
+    ["hall", "store"]
+  ],
+  "unwanted": [
+    ["kitchen", "toilet"]
   ],
   "observed": [
-    [
-      "dining",
-      "kitchen"
-    ]
+    ["dining", "kitchen"],
+    ["bathroom", "bedroom"],
+    ["toilet", "kitchen"],
+    ["hall", "dining"]
   ]
 }
